@@ -22,8 +22,9 @@ Overlay nhỏ gọn, nền trong suốt dành cho Windows giúp theo dõi thời
 ## Cách cài đặt & chạy
 
 ### Dành cho người dùng phổ thông (Chạy ngay)
-1. Tải file **`TimingSpell.exe`** (từ mục **Releases** hoặc file `.rar`/`.zip` bạn nhận được).
-2. Nhấn đúp chuột vào **`TimingSpell.exe`** để mở và dùng ngay — **không cần cài đặt thêm .NET hay bất kỳ môi trường nào**.
+1. Tải file **`TimingSpell.zip`** trong mục **Releases**.
+2. Chuột phải vào file `.zip` chọn **Extract All...** (Giải nén).
+3. Mở file **`TimingSpell.exe`** vừa giải nén để dùng ngay — **không cần cài đặt thêm .NET hay bất kỳ môi trường nào**.
    > **Lưu ý nhỏ:** Lần đầu mở, nếu Windows SmartScreen hiện bảng xanh cảnh báo vì file chưa ký số, bạn bấm **More info** → **Run anyway** để chạy.
 
 ### Dành cho lập trình viên (Tự build từ mã nguồn)
