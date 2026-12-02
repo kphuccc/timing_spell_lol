@@ -21,23 +21,20 @@ Overlay nhỏ gọn, nền trong suốt dành cho Windows giúp theo dõi thời
 
 ## Cách cài đặt & chạy
 
-### Cách 1: Chạy trực tiếp file `.exe` (khuyên dùng)
-1. Tải file `TimingSpell.exe` (từ mục **Releases** hoặc file bạn nhận được).
-2. Mở trực tiếp `TimingSpell.exe` để sử dụng.
-   > **Lưu ý:** Nếu Windows báo thiếu runtime, hãy cài đặt **.NET 9.0 Desktop Runtime (x64)** tại trang chủ Microsoft: https://dotnet.microsoft.com/download/dotnet/9.0
+### Dành cho người dùng phổ thông (Chạy ngay)
+1. Tải file **`TimingSpell.exe`** (từ mục **Releases** hoặc file `.rar`/`.zip` bạn nhận được).
+2. Nhấn đúp chuột vào **`TimingSpell.exe`** để mở và dùng ngay — **không cần cài đặt thêm .NET hay bất kỳ môi trường nào**.
+   > **Lưu ý nhỏ:** Lần đầu mở, nếu Windows SmartScreen hiện bảng xanh cảnh báo vì file chưa ký số, bạn bấm **More info** → **Run anyway** để chạy.
 
-### Cách 2: Tự build từ mã nguồn
+### Dành cho lập trình viên (Tự build từ mã nguồn)
 Yêu cầu máy đã cài **.NET 9 SDK** trên Windows.
 
 ```powershell
 # Chạy unit tests
 dotnet test TimingSpell.sln -c Release
 
-# Xuất ra file TimingSpell.exe (gọn nhẹ, cần .NET 9 Desktop Runtime)
-dotnet publish src/TimingSpell/TimingSpell.csproj -c Release -r win-x64 --no-self-contained -o publish
-
-# Hoặc xuất bản Self-Contained (chạy được ngay trên máy chưa cài .NET 9)
-dotnet publish src/TimingSpell/TimingSpell.csproj -c Release -r win-x64 --self-contained true -p:EnableCompressionInSingleFile=true -o publish-standalone
+# Xuất ra 1 file TimingSpell.exe độc lập (Self-Contained, chạy trên mọi máy Windows 10/11 64-bit)
+dotnet publish src/TimingSpell/TimingSpell.csproj -c Release -o publish
 ```
 
 ---

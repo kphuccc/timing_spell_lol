@@ -8,8 +8,10 @@
     <UseWPF>true</UseWPF>
     <AssemblyName>TimingSpell</AssemblyName>
     <RootNamespace>TimingSpell</RootNamespace>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <PublishSingleFile>true</PublishSingleFile>
-    <SelfContained>false</SelfContained>
+    <SelfContained>true</SelfContained>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
   </PropertyGroup>
 
